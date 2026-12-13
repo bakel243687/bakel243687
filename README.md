@@ -2,18 +2,12 @@
 
 ![RD7 Static Banner](https://img.shields.io/static/v1?label=RD7&message=Ethical%20Hacker&color=D3D3D3&style=for-the-badge)
 
-> Silently breaking barriers; 
-> Boldly securing the future; 
-> Hacker mindset, defender’s heart; 
-> Breaking things to make them stronger; 
-> Securing systems, one exploit at a time
-
 ---
 
 ## About Me  
-Nothing really matters — it’s all mindset.
+Nothing really matters, it’s all mindset.
 
-I’m a cybersecurity student and aspiring penetration tester who operates in the space between breaking and securing systems. I build controlled lab environments to simulate real-world scenarios, exploring vulnerabilities in Active Directory, networks, and system configurations to understand how they fail and how to defend them.
+I’m a cybersecurity student and aspiring penetration tester who operates in the space between breaking and securing systems. I build controlled lab environments to simulate real-world scenarios, exploring vulnerabilities in Active Directory, networks, and system configurations to understand how they fail and the security patches.
 
 My focus is on ethical hacking, from enumeration to post-exploitation, with a mindset rooted in continuous learning, structured experimentation, and precision. I approach security by thinking like an attacker while building like a defender.
 
